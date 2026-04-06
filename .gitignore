@@ -1,0 +1,92 @@
+.vs/
+.vscode/
+
+# Build results
+[Bb]in/
+[Oo]bj/
+build/
+out/
+
+# Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+*.vcxprojfilters
+
+# Visual Studio database files
+*.dbmdl
+
+# Visual Studio Code workspace
+.vscode/*
+!/.vscode/settings.json
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+packages.config
+
+# msbuild logs
+msbuild.log
+
+# Publish output
+publish/
+*.Publish.xml
+
+# Rider
+.idea/
+*.sln.iml
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# NCrunch
+*.ncrunch*
+_NCrunch*
+
+# Coverage and test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# DotCover
+*.dotCover
+
+# Entity Framework
+*.edmx.diagram
+
+# SQL Server files
+*.mdf
+*.ldf
+
+# Node / npm
+node_modules/
+
+# OS generated files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Ignore compiled Python files (if any)
+__pycache__/
+*.pyc
+
+# Ignore Rider and other IDE caches
+/.idea/
+
+# Ignore user-specific and sensitive files
+*.p12
+*.snk
+*.pubxml.user
+
